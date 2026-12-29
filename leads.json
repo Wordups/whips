@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-29",
+  "leads": [
+    {
+      "id": "accord-2016-balt",
+      "name": "2016 Honda Accord",
+      "group": "Daily",
+      "price": 6000,
+      "miles": 100000,
+      "place": "Baltimore, MD",
+      "title": "Clean (seller claim)",
+      "state": "Lead",
+      "notes": "Trim unconfirmed. Verify VIN, service history and title before inspection.",
+      "url": "https://www.craigslist.org/view/d/baltimore-2016-honda-accord/9oENQq7a6dkQwWGayHj16S"
+    },
+    {
+      "id": "camry-2016-hv",
+      "name": "2016 Toyota Camry SE",
+      "group": "Daily",
+      "price": 5100,
+      "miles": 248000,
+      "place": "Hunt Valley, MD",
+      "title": "Unverified",
+      "state": "Hold",
+      "notes": "High mileage; requires substantial discount and inspection.",
+      "url": "https://www.cars.com/vehicledetail/67c2fdbb-bd1f-477e-bdc7-39c86a350fcd/"
+    },
+    {
+      "id": "cts-2015-va",
+      "name": "2015 Cadillac CTS Luxury",
+      "group": "Luxury",
+      "price": 6999,
+      "miles": 142718,
+      "place": "Fredericksburg, VA",
+      "title": "Unverified",
+      "state": "Hold",
+      "notes": "Advertised discount conditional; another source lists a higher price. Needs confirmed cash price.",
+      "url": "https://www.jdpower.com/inventory/2015/cadillac/cts/fredricksburg-va/1g6ar5sx6f0143581?dealercode=21091"
+    },
+    {
+      "id": "x5-2015-joppa",
+      "name": "2015 BMW X5 35i",
+      "group": "Luxury",
+      "price": 6300,
+      "miles": 143241,
+      "place": "Joppa, MD",
+      "title": "Clean (seller claim)",
+      "state": "Sold",
+      "notes": "Sold per updated listing. Reference only; asking price, not confirmed sale price.",
+      "url": "https://www.craigslist.org/view/d/joppa-2015-bmw-x5/FH7XpvLv8RGEQuLFnCJIMg"
+    }
+  ]
+}
